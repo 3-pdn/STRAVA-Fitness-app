@@ -1,0 +1,1 @@
+print('EDA placeholder for STRAVA dataset')
